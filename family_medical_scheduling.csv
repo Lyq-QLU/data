@@ -1,0 +1,13 @@
+schedule_id,family_id,patient_id,patient_age,condition,severity,preferred_visit_window,appointment_start,appointment_end,provider_id,provider_role,visit_mode,address_city,address_district,estimated_duration_min,status,created_at
+SCH-0001,FAM-1001,PAT-2001,72,hypertension,medium,08:00-10:00,2026-06-03T08:30:00+08:00,2026-06-03T09:10:00+08:00,MED-301,general_practitioner,home_visit,Shanghai,Pudong,40,confirmed,2026-05-20T09:12:00+08:00
+SCH-0002,FAM-1002,PAT-2002,6,fever,high,09:00-11:00,2026-06-03T09:20:00+08:00,2026-06-03T09:50:00+08:00,MED-302,pediatric_nurse,telemedicine,Beijing,Haidian,30,confirmed,2026-05-20T09:35:00+08:00
+SCH-0003,FAM-1003,PAT-2003,58,postoperative_care,high,13:00-15:00,2026-06-03T13:10:00+08:00,2026-06-03T14:00:00+08:00,MED-303,rehab_nurse,home_visit,Guangzhou,Tianhe,50,confirmed,2026-05-20T10:02:00+08:00
+SCH-0004,FAM-1004,PAT-2004,83,diabetes_followup,medium,14:00-16:00,2026-06-03T14:20:00+08:00,2026-06-03T14:55:00+08:00,MED-304,general_practitioner,home_visit,Chengdu,Jinjiang,35,pending,2026-05-20T10:21:00+08:00
+SCH-0005,FAM-1005,PAT-2005,45,medication_review,low,10:00-12:00,2026-06-03T10:15:00+08:00,2026-06-03T10:40:00+08:00,MED-305,pharmacist,telemedicine,Shenzhen,Nanshan,25,confirmed,2026-05-20T10:47:00+08:00
+SCH-0006,FAM-1006,PAT-2006,67,chronic_obstructive_pulmonary_disease,high,15:00-17:00,2026-06-03T15:30:00+08:00,2026-06-03T16:15:00+08:00,MED-306,respiratory_therapist,home_visit,Wuhan,Wuchang,45,confirmed,2026-05-20T11:05:00+08:00
+SCH-0007,FAM-1007,PAT-2007,34,prenatal_check,medium,09:00-10:30,2026-06-04T09:00:00+08:00,2026-06-04T09:35:00+08:00,MED-307,midwife,home_visit,Hangzhou,Xihu,35,confirmed,2026-05-20T11:36:00+08:00
+SCH-0008,FAM-1008,PAT-2008,76,stroke_rehabilitation,high,16:00-18:00,2026-06-04T16:20:00+08:00,2026-06-04T17:10:00+08:00,MED-303,rehab_nurse,home_visit,Nanjing,Qinhuai,50,pending,2026-05-20T12:14:00+08:00
+SCH-0009,FAM-1009,PAT-2009,52,mental_health_followup,medium,19:00-20:00,2026-06-04T19:05:00+08:00,2026-06-04T19:45:00+08:00,MED-308,psychologist,telemedicine,Xian,Yanta,40,confirmed,2026-05-20T12:41:00+08:00
+SCH-0010,FAM-1010,PAT-2010,29,wound_dressing,medium,11:00-13:00,2026-06-04T11:30:00+08:00,2026-06-04T12:00:00+08:00,MED-309,surgical_nurse,home_visit,Chongqing,Yuzhong,30,confirmed,2026-05-20T13:03:00+08:00
+SCH-0011,FAM-1011,PAT-2011,88,heart_failure_monitoring,high,08:00-09:30,2026-06-05T08:15:00+08:00,2026-06-05T09:00:00+08:00,MED-310,cardiac_nurse,home_visit,Tianjin,Nankai,45,confirmed,2026-05-20T13:24:00+08:00
+SCH-0012,FAM-1012,PAT-2012,4,asthma_followup,medium,17:00-19:00,2026-06-05T17:20:00+08:00,2026-06-05T17:50:00+08:00,MED-302,pediatric_nurse,telemedicine,Suzhou,Gusu,30,confirmed,2026-05-20T13:48:00+08:00
