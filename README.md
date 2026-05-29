@@ -2,7 +2,7 @@
 
 ## 家庭医疗调度数据集
 
-文件：`/tmp/workspace/Lyq-QLU/data/family_medical_scheduling.csv`
+文件：`family_medical_scheduling.csv`
 
 该数据集用于模拟家庭医疗（上门/远程）调度场景，包含患者基础信息、病情优先级、预约时间窗、执行人员、服务方式与调度状态等字段。
 
